@@ -1,0 +1,443 @@
+{
+  "pizzas": [
+    {
+      "id": "0001",
+      "type": "veg",
+      "price": 290,
+      "name": "Paneer Tikka",
+      "image": "https://thumb9.shutterstock.com/display_pic_with_logo/376831/127528958/stock-photo-delicious-italian-pizza-over-white-127528958.jpg",
+      "description": "This is a popular Italian pizza flavoured with marinated tikka sauce and paneer.",
+      "ingredients": [
+        "Dough/Flour",
+        "Pizza Sauce",
+        "Pizza Sauce Seasoning",
+        "Cheese"
+      ],
+      "toppings": [
+        110,
+        111,
+        105,
+        112,
+        119
+      ]
+    },
+    {
+      "id": "0002",
+      "type": "nonveg",
+      "price": 350,
+      "name": "Chicken Italiana",
+      "image": "https://thumb7.shutterstock.com/display_pic_with_logo/96886/96886,1274350207,7/stock-photo-pizza-53553874.jpg",
+      "description": "This is a popular Italian pizza flavoured with a light sugary taste and creamy touch.",
+      "ingredients": [
+        "Deep Dish Pizza Mix",
+        "Pizza Sauce",
+        "Pizza Sauce Seasoning",
+        "Cheese",
+        "Sugar and Cinnamon Blend",
+        "Plain Butter"
+      ],
+      "toppings": [
+        101,
+        107,
+        102,
+        112,
+        103
+      ]
+    },
+    {
+      "id": "0003",
+      "type": "veg",
+      "price": 310,
+      "name": "Veggie Supreme",
+      "image": "https://thumb1.shutterstock.com/display_pic_with_logo/1003451/770556520/stock-photo-hot-pizza-with-pepperoni-sausage-on-a-dark-background-with-copy-space-pizza-with-mushrooms-770556520.jpg",
+      "description": "This is a popular Italian pizza flavoured with crushed garlic, herbs, and topped with sweet corn.",
+      "ingredients": [
+        "Deep Dish Pizza Mix",
+        "Pizza Sauce",
+        "Pizza Sauce Seasoning",
+        "Cheese",
+        "Garlic Herbs",
+        "Flavoured Butter"
+      ],
+      "toppings": [
+        111,
+        114,
+        102,
+        112,
+        104
+      ]
+    },
+    {
+      "id": "0004",
+      "type": "nonveg",
+      "price": 400,
+      "name": "Triple Chicken Feast",
+      "image": "https://thumb9.shutterstock.com/display_pic_with_logo/2793292/332497832/stock-photo-mixture-pizza-italian-food-332497832.jpg",
+      "description": "This is a popular Italian pizza flavoured with Greek dressing and topped with chicken keema and meatballs.",
+      "ingredients": [
+        "Low Carb Pizza Dough",
+        "Pizza Sauce",
+        "Pizza Sauce Seasoning",
+        "Cheese",
+        "Greek Dressing",
+        "Cajun Seasoning"
+      ],
+      "toppings": [
+        107,
+        111,
+        112,
+        114
+      ]
+    },
+    {
+      "id": "0005",
+      "type": "nonveg",
+      "price": 625,
+      "name": "Ultimate Chicken",
+      "image": "https://thumb7.shutterstock.com/display_pic_with_logo/2793292/246331354/stock-photo-pizza-margherita-italian-246331354.jpg",
+      "description": "This is a popular Italian pizza flavoured with BBQ sauce and butter, featuring a soft base with multiple chicken toppings.",
+      "ingredients": [
+        "Deep Dish Pizza Mix",
+        "Pizza Sauce",
+        "Pizza Sauce Seasoning",
+        "Cheese",
+        "BBQ Sauce",
+        "Cajun Seasoning",
+        "Flavoured Butter"
+      ],
+      "toppings": [
+        101,
+        107,
+        111
+      ]
+    },
+    {
+      "id": "0006",
+      "type": "nonveg",
+      "price": 400,
+      "name": "Triple Chicken Feast",
+      "image": "https://thumb9.shutterstock.com/display_pic_with_logo/2793292/332497832/stock-photo-mixture-pizza-italian-food-332497832.jpg",
+      "description": "This is a popular Italian pizza flavoured with Greek dressing and topped with chicken keema and meatballs.",
+      "ingredients": [
+        "Low Carb Pizza Dough",
+        "Pizza Sauce",
+        "Pizza Sauce Seasoning",
+        "Cheese",
+        "Greek Dressing",
+        "Cajun Seasoning"
+      ],
+      "toppings": [
+        107,
+        111,
+        112,
+        114
+      ]
+    }
+  ],
+  "toppings": [
+    {
+      "id": "101",
+      "name": "Pepperoni",
+      "price": 110,
+      "image": "https://thumb1.shutterstock.com/display_pic_with_logo/55755/161642033/stock-photo-single-slice-of-pepperoni-meat-isolated-on-white-with-path-shot-from-above-161642033.jpg"
+    },
+    {
+      "id": "102",
+      "name": "Mushroom",
+      "price": 35,
+      "image": "https://thumb9.shutterstock.com/display_pic_with_logo/1207547/568114672/stock-photo-fresh-cultivated-button-mushrooms-and-twigs-of-parsley-in-the-wooden-basket-one-whole-mushroom-and-568114672.jpg"
+    },
+    {
+      "id": "103",
+      "name": "Black Beans",
+      "price": 45,
+      "image": "https://thumb1.shutterstock.com/display_pic_with_logo/180783430/755093356/stock-photo-black-beans-grain-on-white-background-755093356.jpg"
+    },
+    {
+      "id": "104",
+      "name": "Black Olive",
+      "price": 50,
+      "image": "https://thumb7.shutterstock.com/display_pic_with_logo/137002/244097551/stock-photo-black-cut-olive-rings-isolated-on-white-244097551.jpg"
+    },
+    {
+      "id": "105",
+      "name": "Green Olive",
+      "price": 50,
+      "image": "https://thumb7.shutterstock.com/display_pic_with_logo/4526794/639321544/stock-photo-stuffed-olives-isolated-on-white-background-639321544.jpg"
+    },
+    {
+      "id": "106",
+      "name": "Jalapeño",
+      "price": 45,
+      "image": "https://thumb7.shutterstock.com/display_pic_with_logo/999701/250939984/stock-photo-sliced-green-jalapeno-peppers-on-white-background-250939984.jpg"
+    },
+    {
+      "id": "107",
+      "name": "Chicken",
+      "price": 60,
+      "image": "https://thumb7.shutterstock.com/display_pic_with_logo/371512/583587001/stock-photo-fresh-raw-chicken-isolated-on-white-583587001.jpg"
+    },
+    {
+      "id": "108",
+      "name": "Tomato",
+      "price": 20,
+      "image": "https://thumb1.shutterstock.com/display_pic_with_logo/721492/400195690/stock-photo-tomatoes-isolated-on-white-background-400195690.jpg"
+    },
+    {
+      "id": "110",
+      "name": "Paneer",
+      "price": 45,
+      "image": "https://thumb7.shutterstock.com/display_pic_with_logo/605002/195341264/stock-photo-piece-of-cheese-or-paneer-isolated-on-a-white-background-195341264.jpg"
+    },
+    {
+      "id": "111",
+      "name": "Fried Onion",
+      "price": 18,
+      "image": "https://thumb1.shutterstock.com/display_pic_with_logo/152950/630261116/stock-photo-delicious-crispy-fried-onion-rings-isolated-on-white-630261116.jpg"
+    },
+    {
+      "id": "112",
+      "name": "Capsicum",
+      "price": 15,
+      "image": "https://thumb7.shutterstock.com/display_pic_with_logo/259963/259963,1235208469,1/stock-photo-vegetables-bulgarian-pepper-on-a-white-background-isolated-25335661.jpg"
+    },
+    {
+      "id": "114",
+      "name": "Sweet Corn",
+      "price": 38,
+      "image": "https://thumb7.shutterstock.com/display_pic_with_logo/3102608/706329457/stock-photo-sweet-corn-in-wooden-bowl-and-spoon-isolated-on-white-background-706329457.jpg"
+    },
+    {
+      "id": "119",
+      "name": "Red Paprika",
+      "price": 30,
+      "image": "https://thumb9.shutterstock.com/display_pic_with_logo/676765/343609895/stock-photo-chili-pepper-isolated-on-a-white-background-343609895.jpg"
+    }
+  ],
+  "users": [
+    {
+      "id": "6f33",
+      "name": "Khanak Gupta",
+      "email": "khanak.gupta123@gmail.com",
+      "phone": "0011223355",
+      "password": "Khanak@098"
+    },
+    {
+      "name": "Sheetal Sharma",
+      "email": "sheetalsharma123@gmail.com",
+      "phone": "8877665544",
+      "password": "Sheetal@098",
+      "id": "id49WtdN6Z8"
+    }
+  ],
+  "cart": [],
+  "orders": [
+    {
+      "orderId": 809829,
+      "userId": "6f33",
+      "customer": {
+        "name": "Khanak Gupta",
+        "email": "khanak.gupta123@gmail.com",
+        "phone": "0011223355"
+      },
+      "deliveryDetails": {
+        "address": "7383 Sector 84 Gurugram ",
+        "landmark": "T Tower",
+        "city": "Gurugram",
+        "pincode": "837392",
+        "comments": "Check the Package Carefully."
+      },
+      "items": [
+        {
+          "userId": "6f33",
+          "pizzaId": "0003",
+          "name": "Veggie Supreme",
+          "image": "https://thumb1.shutterstock.com/display_pic_with_logo/1003451/770556520/stock-photo-hot-pizza-with-pepperoni-sausage-on-a-dark-background-with-copy-space-pizza-with-mushrooms-770556520.jpg",
+          "quantity": 1,
+          "basePrice": 310,
+          "extraPrice": 68,
+          "price": 378,
+          "selectedIngredients": [
+            {
+              "id": "119",
+              "name": "Red Paprika",
+              "price": 30,
+              "image": "https://thumb9.shutterstock.com/display_pic_with_logo/676765/343609895/stock-photo-chili-pepper-isolated-on-a-white-background-343609895.jpg"
+            },
+            {
+              "id": "114",
+              "name": "Sweet Corn",
+              "price": 38,
+              "image": "https://thumb7.shutterstock.com/display_pic_with_logo/3102608/706329457/stock-photo-sweet-corn-in-wooden-bowl-and-spoon-isolated-on-white-background-706329457.jpg"
+            }
+          ],
+          "id": "9vgTSHtKXOo"
+        },
+        {
+          "userId": "6f33",
+          "pizzaId": "0002",
+          "name": "Chicken Italiana",
+          "image": "https://thumb7.shutterstock.com/display_pic_with_logo/96886/96886,1274350207,7/stock-photo-pizza-53553874.jpg",
+          "quantity": 1,
+          "basePrice": 350,
+          "extraPrice": 130,
+          "price": 480,
+          "selectedIngredients": [
+            {
+              "id": "104",
+              "name": "Black Olive",
+              "price": 50,
+              "image": "https://thumb7.shutterstock.com/display_pic_with_logo/137002/244097551/stock-photo-black-cut-olive-rings-isolated-on-white-244097551.jpg"
+            },
+            {
+              "id": "103",
+              "name": "Black Beans",
+              "price": 45,
+              "image": "https://thumb1.shutterstock.com/display_pic_with_logo/180783430/755093356/stock-photo-black-beans-grain-on-white-background-755093356.jpg"
+            },
+            {
+              "id": "102",
+              "name": "Mushroom",
+              "price": 35,
+              "image": "https://thumb9.shutterstock.com/display_pic_with_logo/1207547/568114672/stock-photo-fresh-cultivated-button-mushrooms-and-twigs-of-parsley-in-the-wooden-basket-one-whole-mushroom-and-568114672.jpg"
+            }
+          ],
+          "id": "-vlqgFJl-7o"
+        }
+      ],
+      "subtotal": 858,
+      "tax": 0,
+      "delivery": 0,
+      "total": 858,
+      "status": "delivered",
+      "date": "2026-08-03T14:47:55.547Z",
+      "id": "ntjelEGR_pM"
+    },
+    {
+      "orderId": 434204,
+      "userId": "6f33",
+      "customer": {
+        "name": "Khanak Gupta",
+        "email": "khanak.gupta123@gmail.com",
+        "phone": "0011223355"
+      },
+      "deliveryDetails": {
+        "address": "New Delhi",
+        "landmark": "T Tower",
+        "city": "Gurugram",
+        "pincode": "121931",
+        "comments": ".jh,kjd"
+      },
+      "items": [
+        {
+          "userId": "6f33",
+          "pizzaId": "0001",
+          "name": "Paneer Tikka",
+          "image": "https://thumb9.shutterstock.com/display_pic_with_logo/376831/127528958/stock-photo-delicious-italian-pizza-over-white-127528958.jpg",
+          "quantity": 2,
+          "basePrice": 290,
+          "extraPrice": 30,
+          "price": 320,
+          "selectedIngredients": [
+            {
+              "id": "119",
+              "name": "Red Paprika",
+              "price": 30,
+              "image": "https://thumb9.shutterstock.com/display_pic_with_logo/676765/343609895/stock-photo-chili-pepper-isolated-on-a-white-background-343609895.jpg"
+            }
+          ],
+          "id": "SuOk_DM2UP0"
+        },
+        {
+          "userId": "6f33",
+          "pizzaId": "0001",
+          "name": "Paneer Tikka",
+          "image": "https://thumb9.shutterstock.com/display_pic_with_logo/376831/127528958/stock-photo-delicious-italian-pizza-over-white-127528958.jpg",
+          "quantity": 1,
+          "basePrice": 290,
+          "extraPrice": 83,
+          "price": 373,
+          "selectedIngredients": [
+            {
+              "id": "119",
+              "name": "Red Paprika",
+              "price": 30,
+              "image": "https://thumb9.shutterstock.com/display_pic_with_logo/676765/343609895/stock-photo-chili-pepper-isolated-on-a-white-background-343609895.jpg"
+            },
+            {
+              "id": "114",
+              "name": "Sweet Corn",
+              "price": 38,
+              "image": "https://thumb7.shutterstock.com/display_pic_with_logo/3102608/706329457/stock-photo-sweet-corn-in-wooden-bowl-and-spoon-isolated-on-white-background-706329457.jpg"
+            },
+            {
+              "id": "112",
+              "name": "Capsicum",
+              "price": 15,
+              "image": "https://thumb7.shutterstock.com/display_pic_with_logo/259963/259963,1235208469,1/stock-photo-vegetables-bulgarian-pepper-on-a-white-background-isolated-25335661.jpg"
+            }
+          ],
+          "id": "Z9m5nmtoOO8"
+        }
+      ],
+      "subtotal": 1013,
+      "tax": 0,
+      "delivery": 0,
+      "total": 1013,
+      "status": "Placed",
+      "date": "2026-08-04T14:39:45.963Z",
+      "id": "eDl5XihoV0k"
+    },
+    {
+      "orderId": 254352,
+      "userId": "6f33",
+      "customer": {
+        "name": "Khanak Gupta",
+        "email": "khanak.gupta123@gmail.com",
+        "phone": "0011223355"
+      },
+      "deliveryDetails": {
+        "address": "New Delhi",
+        "landmark": "T Tower",
+        "city": "Gurugram",
+        "pincode": "768689",
+        "comments": "kugcdsui"
+      },
+      "items": [
+        {
+          "userId": "6f33",
+          "pizzaId": "0001",
+          "name": "Paneer Tikka",
+          "image": "https://thumb9.shutterstock.com/display_pic_with_logo/376831/127528958/stock-photo-delicious-italian-pizza-over-white-127528958.jpg",
+          "quantity": 3,
+          "basePrice": 290,
+          "extraPrice": 68,
+          "price": 358,
+          "selectedIngredients": [
+            {
+              "id": "119",
+              "name": "Red Paprika",
+              "price": 30,
+              "image": "https://thumb9.shutterstock.com/display_pic_with_logo/676765/343609895/stock-photo-chili-pepper-isolated-on-a-white-background-343609895.jpg"
+            },
+            {
+              "id": "114",
+              "name": "Sweet Corn",
+              "price": 38,
+              "image": "https://thumb7.shutterstock.com/display_pic_with_logo/3102608/706329457/stock-photo-sweet-corn-in-wooden-bowl-and-spoon-isolated-on-white-background-706329457.jpg"
+            }
+          ],
+          "id": "6Hc56-YMQ7Y"
+        }
+      ],
+      "subtotal": 1074,
+      "tax": 53.7,
+      "delivery": 0,
+      "total": 1127.7,
+      "status": "Placed",
+      "date": "2026-08-05T09:04:18.916Z",
+      "id": "JLhyMAyk8Ts"
+    }
+  ],
+  "$schema": "./node_modules/json-server/schema.json"
+}

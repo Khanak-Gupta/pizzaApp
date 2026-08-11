@@ -1,0 +1,7 @@
+Execution of JSON SERVER: npx json-server --watch db/db.json --port 3000
+Execution of React App: npm run dev 
+Installed Libraries:
+npm install react react-dom
+npm install @reduxjs/toolkit react-redux
+npm install axios
+npm install react-icons
